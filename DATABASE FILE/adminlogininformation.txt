@@ -1,0 +1,29 @@
+1)
+Mohamed Aasif
+Aasif
+aasif@gmail.com
+rx100
+
+2)
+Monish
+Monish
+monish89@gmail.com
+monish123
+
+
+3)
+Mohamed Asan
+asan
+asan77@gmail.com
+asan77
+
+4)
+Mukundan
+Mukudan
+mukundan45@gmail.com
+mukundan456
+
+
+using XAMMP tool
+
+Database file name : "hotelms"
